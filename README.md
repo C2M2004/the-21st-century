@@ -1,16 +1,15 @@
-# The 21st Century — Digital Museum
+# The 21st Century — Digital Museum (photo edition)
 
-Open `index.html` in Chrome, Edge, Firefox, or Safari. No build step or account is required.
+All 33 exhibits now use the project-supplied images, saved in `images/` as WebP files. The existing nine galleries, exhibit text, historical references, timeline, navigation, filters, bookmarks, ratings and submission functionality remain unchanged.
 
-## Features
-- Responsive homepage, six galleries, 13 curated exhibits, and chronological timeline.
-- Search across titles, tags, descriptions, category and year; filter by category or era; sort by date or title.
-- Exhibit details, original vector illustrations, external reference links and two optional YouTube embeds.
-- Browser-local bookmarks, nostalgia ratings, and submission review queue with JSON export.
-- Date-aware archive spotlight, with a fallback when the collection has no anniversary today.
+## Deploy to GitHub Pages
+Extract this ZIP. Upload `index.html`, `README.md` and the entire `images/` folder to the root of your existing repository (main branch). Replace the old HTML and README. Keep the folder name and filenames intact. No build step is required.
 
-## Hosting
-Upload `index.html` to any static hosting provider (such as GitHub Pages, Netlify, or Vercel). It is a single-file static site using hash-based routes. HTTPS hosting is recommended. Google Fonts and linked media require internet access; the core website works offline with fallback fonts. Video embedding is subject to YouTube availability and browser restrictions.
+## Local preview
+Open `index.html` after extraction. Keep the `images` folder beside it. Images are local; fonts, external references and embedded video still need internet access.
 
-## Limitations and next steps
-This is a working frontend, not a shared multiuser service. No authentication, server database, public submission moderation, or cross-device synchronization is configured. localStorage stores data on the current browser; clearing site data removes it. Some browsers restrict localStorage for file URLs. The current visual identity is a new interpretation of the original INST406 concept, not a direct Figma export. All illustrations are original editorial representations, not archival originals; original sources are linked. For production, add a curated, rights-cleared media library and a backend such as Supabase with authenticated moderation, validation, and row-level security.
+## Image notes and permissions
+The images were supplied by the project team. Their original authors, licenses and permission for public republication have not been independently verified. Historical references in the museum are not automatically image-source or license citations. Confirm image rights or use appropriately licensed alternatives before public deployment. The recession photograph depicts a 2011 protest in the aftermath of the crisis; the Animal Crossing image is later Switch 2 Edition artwork. These distinctions are labeled in the exhibits.
+
+## Editing
+Edit `A` / `A.push(...)` in `index.html` for exhibit text, `CATS` for galleries, and `MEDIA` for image paths and captions. Bookmarks, ratings and submissions are stored in each visitor's browser; no shared database is configured.
